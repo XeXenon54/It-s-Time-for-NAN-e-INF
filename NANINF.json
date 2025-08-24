@@ -1,0 +1,14 @@
+{
+	"id": "NANINF",
+	"name": "Time For NAN-INF",
+	"display_name": "TIME FOR NAN-INF",
+	"author": ["onyxenon_404"],
+	"description": "Collection of various unbalanced Jokers. Coded by PinkFocalors.",
+	"prefix": "inf",
+	"main_file": "NanInf.lua",
+	"priority": 10,
+	"badge_colour": "#FF00FF",
+	"badge_text_colour": "#DC143C",
+	"version": "1.0.6",
+	"dependencies": []
+}
